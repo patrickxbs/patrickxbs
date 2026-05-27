@@ -1,16 +1,21 @@
 Patrick Bastos
 ---
-Sou um desenvolvedor de software, movido pela curiosidade e vontade de aprender. Atualmente, estou focado nos estudos de Java e Spring Boot para desenvolver sistemas robustos e eficientes. Prezo por escrever código limpo e reutilizável, e gosto de colaborar e compartilhar conhecimento. Também estou aprimorando minhas habilidades em algoritmos e estruturas de dados, por acreditar que são fundamentais para criar soluções inteligentes para os desafios do dia a dia.
+Sou um desenvolvedor de software, movido pela curiosidade e vontade de aprender. Tenho conhecimento em desenvolvimento fullstack utilizando NestJS, Next.js e Java/Spring Boot Prezo por escrever código limpo, gosto de colaborar e compartilhar conhecimento. Também estou aprimorando minhas habilidades em algoritmos e estruturas de dados, por acreditar que são fundamentais para criar soluções inteligentes para os desafios do dia a dia.
+
+
+Skills: 
+- Linguagem: Java, TypeScript
+- Framework: Spring Boot, NestJs, Next,js
+- APIs: REST, GraphQL
+- Testes: JUnit, Mockito, Jest
+- SQL: MySQL e PostgreSQL
+- NoSQL: MongoDB e Redis (cache)
+- Mensageria: Kafka e SQS
+- Cloud: AWS (EC2, ECS, Lambda, API Gateway, S3, SNS, SQS, VPC)
+- Arquiteturas: MVC, Clean Architecture, Microservices, Event-Driven
+- Observabilidade: Grafana
+- CI/CD: GitHub Actions
+- Container: Docker
+- Metodologia: Scrum
 
 🎓 Graduando em Sistemas de Informação - [UFBA](https://www.ufba.br/)
-
-Technology 💻
----
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-<img align="left" alt="Spring" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />
-<img align="left" alt="MySQL" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-<img align="left" alt="JUnit" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" />
-<img align="left" alt="Docker" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="Postman" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" />
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
