@@ -1,6 +1,7 @@
 Patrick Bastos
 ---
 💻 Software Enginner at @Credifit
+
 🎓 Undergraduate in Information Systems - [UFBA](https://www.ufba.br/)
 
 
